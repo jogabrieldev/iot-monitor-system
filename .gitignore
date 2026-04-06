@@ -1,0 +1,12 @@
+# Pastas de compilação
+bin/
+target/
+
+# Arquivos de configuração do Eclipse
+.settings/
+.classpath
+.project
+
+# Arquivos temporários e logs
+*.log
+.DS_Store
