@@ -4,8 +4,8 @@ Este é um projeto de monitoramento residencial baseado em **IoT (Internet of Th
 
 ## 🚀 Tecnologias Utilizadas
 
-* **Java 8+**: Linguagem base para a lógica de monitoramento.
-* **Programação Orientada a Objetos (POO)**: Uso de conceitos avançados para escalabilidade.
+* **Java 21**: Linguagem base para a lógica de monitoramento.
+* **Programação Orientada a Objetos (POO)**: Uso de conceitos para escalabilidade.
 * **Comunicação Serial**: Estrutura preparada para conexão via portas COM (ex: Arduino via USB).
 
 ## 🏗️ Diferenciais Técnicos (POO)
@@ -26,7 +26,7 @@ O projeto foi construído focando em boas práticas de desenvolvimento:
 
 ## 🛠️ Como Executar
 
-1.  Certifique-se de ter o **JDK 8** ou superior instalado.
+1.  Certifique-se de ter o **JDK 21** ou superior instalado.
 2.  Clone este repositório:
     ```bash
     git clone [https://github.com/jogabrieldev/iot-monitor-system.git](https://github.com/jogabrieldev/iot-monitor-system.git)
